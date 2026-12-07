@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:35:45.822Z",
+  "lastUpdated": "2026-12-07T00:48:59.728Z",
   "week": 13,
   "matchups": [
     {
@@ -37,7 +37,7 @@
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 111.1
+        "projected": 111
       },
       "away": {
         "teamId": 2,
@@ -88,7 +88,7 @@
         "teamId": 10,
         "name": "Perry Hall  Pickers ",
         "score": 0,
-        "projected": 118.4
+        "projected": 118.5
       },
       "winner": "UNDECIDED"
     }
