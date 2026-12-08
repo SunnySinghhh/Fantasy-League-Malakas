@@ -1,19 +1,34 @@
 {
-  "lastUpdated": "2026-12-07T23:06:09.219Z",
-  "week": 13,
+  "lastUpdated": "2026-12-08T08:23:08.474Z",
+  "week": 14,
   "matchups": [
     {
       "home": {
-        "teamId": 8,
-        "name": "Pandelidis FC",
+        "teamId": 12,
+        "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 112.1
+        "projected": 99.5
       },
       "away": {
-        "teamId": 3,
-        "name": "The Navengers",
+        "teamId": 10,
+        "name": "Perry Hall  Pickers ",
         "score": 0,
-        "projected": 127.5
+        "projected": 112
+      },
+      "winner": "UNDECIDED"
+    },
+    {
+      "home": {
+        "teamId": 2,
+        "name": "JPOPS",
+        "score": 0,
+        "projected": 103.7
+      },
+      "away": {
+        "teamId": 7,
+        "name": "Xios United",
+        "score": 0,
+        "projected": 106.6
       },
       "winner": "UNDECIDED"
     },
@@ -22,73 +37,58 @@
         "teamId": 9,
         "name": "Milkballs Revengers ",
         "score": 0,
-        "projected": 114.9
+        "projected": 111.1
       },
       "away": {
-        "teamId": 1,
-        "name": "Sunny's Sp*rm Bank",
-        "score": 0,
-        "projected": 102.7
-      },
-      "winner": "UNDECIDED"
-    },
-    {
-      "home": {
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 111
-      },
-      "away": {
-        "teamId": 2,
-        "name": "JPOPS",
-        "score": 0,
-        "projected": 113.4
+        "projected": 114.9
       },
       "winner": "UNDECIDED"
     },
     {
       "home": {
-        "teamId": 12,
-        "name": "DeeGotti's Welfare Warriors ",
+        "teamId": 1,
+        "name": "Sunny's Sp*rm Bank",
         "score": 0,
-        "projected": 113.7
+        "projected": 113.5
       },
       "away": {
-        "teamId": 6,
-        "name": "Houston Hicks",
-        "score": 0,
-        "projected": 106.7
-      },
-      "winner": "UNDECIDED"
-    },
-    {
-      "home": {
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 113.1
-      },
-      "away": {
-        "teamId": 7,
-        "name": "Xios United",
-        "score": 0,
-        "projected": 116.8
+        "projected": 89.9
       },
       "winner": "UNDECIDED"
     },
     {
       "home": {
+        "teamId": 3,
+        "name": "The Navengers",
+        "score": 0,
+        "projected": 139.7
+      },
+      "away": {
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 121.8
+        "projected": 124.6
+      },
+      "winner": "UNDECIDED"
+    },
+    {
+      "home": {
+        "teamId": 6,
+        "name": "Houston Hicks",
+        "score": 0,
+        "projected": 112.2
       },
       "away": {
-        "teamId": 10,
-        "name": "Perry Hall  Pickers ",
+        "teamId": 8,
+        "name": "Pandelidis FC",
         "score": 0,
-        "projected": 118.5
+        "projected": 109
       },
       "winner": "UNDECIDED"
     }
