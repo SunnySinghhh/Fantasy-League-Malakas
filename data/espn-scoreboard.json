@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:40:24.447Z",
+  "lastUpdated": "2026-12-09T05:13:37.703Z",
   "week": 14,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 10.1
+        "projected": 106.7
       },
       "away": {
         "teamId": 10,
@@ -43,7 +43,7 @@
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 114.9
+        "projected": 123.3
       },
       "winner": "UNDECIDED"
     },
