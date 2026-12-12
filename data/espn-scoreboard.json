@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T17:23:55.076Z",
+  "lastUpdated": "2026-12-12T08:54:07.230Z",
   "week": 14,
   "matchups": [
     {
@@ -7,13 +7,13 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 107.8
+        "projected": 106.5
       },
       "away": {
         "teamId": 10,
         "name": "Perry Hall  Pickers ",
         "score": 0,
-        "projected": 122.4
+        "projected": 122.5
       },
       "winner": "UNDECIDED"
     },
@@ -22,7 +22,7 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 121.2
+        "projected": 121.6
       },
       "away": {
         "teamId": 7,
@@ -52,7 +52,7 @@
         "teamId": 1,
         "name": "Sunny's Sp*rm Bank",
         "score": 0,
-        "projected": 122
+        "projected": 121.9
       },
       "away": {
         "teamId": 11,
@@ -73,7 +73,7 @@
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 120.8
+        "projected": 119.5
       },
       "winner": "UNDECIDED"
     },
@@ -82,7 +82,7 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 112.5
+        "projected": 112.4
       },
       "away": {
         "teamId": 8,
