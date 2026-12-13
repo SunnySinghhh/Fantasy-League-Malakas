@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T08:54:07.230Z",
+  "lastUpdated": "2026-12-13T00:45:37.041Z",
   "week": 14,
   "matchups": [
     {
@@ -22,7 +22,7 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 121.6
+        "projected": 121.5
       },
       "away": {
         "teamId": 7,
@@ -37,7 +37,7 @@
         "teamId": 9,
         "name": "Milkballs Revengers ",
         "score": 0,
-        "projected": 114.3
+        "projected": 112.4
       },
       "away": {
         "teamId": 5,
@@ -58,7 +58,7 @@
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 101.8
+        "projected": 99.6
       },
       "winner": "UNDECIDED"
     },
@@ -73,7 +73,7 @@
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 119.5
+        "projected": 119.4
       },
       "winner": "UNDECIDED"
     },
@@ -82,7 +82,7 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 112.4
+        "projected": 115.5
       },
       "away": {
         "teamId": 8,
