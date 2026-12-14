@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:00:08.326Z",
+  "lastUpdated": "2026-12-14T05:10:31.150Z",
   "week": 14,
   "matchups": [
     {
@@ -22,13 +22,13 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 106.3
+        "projected": 113.4
       },
       "away": {
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 125.1
+        "projected": 125
       },
       "winner": "UNDECIDED"
     },
@@ -58,7 +58,7 @@
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 107.1
+        "projected": 107.3
       },
       "winner": "UNDECIDED"
     },
@@ -67,13 +67,13 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 110.3
+        "projected": 121.4
       },
       "away": {
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 122.8
+        "projected": 128.6
       },
       "winner": "UNDECIDED"
     },
@@ -82,13 +82,13 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 115.5
+        "projected": 115.4
       },
       "away": {
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 107.1
+        "projected": 115.4
       },
       "winner": "UNDECIDED"
     }
