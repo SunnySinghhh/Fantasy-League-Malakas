@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T07:49:39.956Z",
+  "lastUpdated": "2026-12-16T18:32:34.311Z",
   "week": 15,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 130.3
+        "projected": 130.4
       },
       "away": null,
       "winner": "UNDECIDED"
@@ -23,7 +23,7 @@
         "teamId": 9,
         "name": "Milkballs Revengers ",
         "score": 0,
-        "projected": 125.6
+        "projected": 129.1
       },
       "winner": "UNDECIDED"
     },
@@ -32,7 +32,7 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 115.6
+        "projected": 124.7
       },
       "away": {
         "teamId": 8,
@@ -57,13 +57,13 @@
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 122
+        "projected": 120.2
       },
       "away": {
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 125.2
+        "projected": 126.4
       },
       "winner": "UNDECIDED"
     },
@@ -72,13 +72,13 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 114.6
+        "projected": 104.9
       },
       "away": {
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 123.3
+        "projected": 124.1
       },
       "winner": "UNDECIDED"
     },
