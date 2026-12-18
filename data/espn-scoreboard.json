@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T14:31:14.410Z",
+  "lastUpdated": "2026-12-18T19:22:51.693Z",
   "week": 15,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 130.3
+        "projected": 130.2
       },
       "away": null,
       "winner": "UNDECIDED"
@@ -23,7 +23,7 @@
         "teamId": 9,
         "name": "Milkballs Revengers ",
         "score": 0,
-        "projected": 130.6
+        "projected": 129.3
       },
       "winner": "UNDECIDED"
     },
@@ -63,7 +63,7 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 126.2
+        "projected": 126.1
       },
       "winner": "UNDECIDED"
     },
@@ -72,13 +72,13 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 104.9
+        "projected": 103.8
       },
       "away": {
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 125.7
+        "projected": 125.8
       },
       "winner": "UNDECIDED"
     },
@@ -87,7 +87,7 @@
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 113.7
+        "projected": 113.3
       },
       "away": {
         "teamId": 12,
