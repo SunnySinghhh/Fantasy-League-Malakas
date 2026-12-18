@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T01:52:30.537Z",
+  "lastUpdated": "2026-12-18T07:33:39.699Z",
   "week": 15,
   "matchups": [
     {
@@ -57,7 +57,7 @@
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 120.2
+        "projected": 120.5
       },
       "away": {
         "teamId": 7,
