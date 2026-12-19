@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:45:40.299Z",
+  "lastUpdated": "2026-12-19T20:44:32.760Z",
   "week": 15,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 131.9
+        "projected": 131.7
       },
       "away": null,
       "winner": "UNDECIDED"
@@ -17,13 +17,13 @@
         "teamId": 10,
         "name": "Perry Hall  Pickers ",
         "score": 0,
-        "projected": 135.2
+        "projected": 134.7
       },
       "away": {
         "teamId": 9,
         "name": "Milkballs Revengers ",
         "score": 0,
-        "projected": 129.2
+        "projected": 128.3
       },
       "winner": "UNDECIDED"
     },
@@ -32,13 +32,13 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 126.2
+        "projected": 124.9
       },
       "away": {
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 125.5
+        "projected": 125.4
       },
       "winner": "UNDECIDED"
     },
@@ -72,7 +72,7 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 103.7
+        "projected": 102.8
       },
       "away": {
         "teamId": 5,
@@ -87,13 +87,13 @@
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 113.3
+        "projected": 113.2
       },
       "away": {
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 117.4
+        "projected": 117.3
       },
       "winner": "UNDECIDED"
     }
