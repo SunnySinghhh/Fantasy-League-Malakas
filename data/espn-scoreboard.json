@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T08:59:27.420Z",
+  "lastUpdated": "2026-12-20T15:07:25.033Z",
   "week": 15,
   "matchups": [
     {
@@ -38,7 +38,7 @@
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 125.4
+        "projected": 111.8
       },
       "winner": "UNDECIDED"
     },
@@ -47,7 +47,7 @@
         "teamId": 1,
         "name": "Sunny's Sp*rm Bank",
         "score": 0,
-        "projected": 124.1
+        "projected": 124
       },
       "away": null,
       "winner": "UNDECIDED"
@@ -72,7 +72,7 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 102.8
+        "projected": 102.7
       },
       "away": {
         "teamId": 5,
@@ -93,7 +93,7 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 117.2
+        "projected": 117.4
       },
       "winner": "UNDECIDED"
     }
