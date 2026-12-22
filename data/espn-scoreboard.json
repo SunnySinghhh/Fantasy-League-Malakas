@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T15:10:32.642Z",
+  "lastUpdated": "2026-12-22T20:55:28.710Z",
   "week": 16,
   "matchups": [
     {
@@ -13,7 +13,7 @@
         "teamId": 10,
         "name": "Perry Hall  Pickers ",
         "score": 0,
-        "projected": 124.7
+        "projected": 124.2
       },
       "winner": "UNDECIDED"
     },
@@ -28,7 +28,7 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 123.2
+        "projected": 122.7
       },
       "winner": "UNDECIDED"
     },
@@ -43,7 +43,7 @@
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 113.5
+        "projected": 97.4
       },
       "winner": "UNDECIDED"
     },
@@ -52,13 +52,13 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 101
+        "projected": 100.9
       },
       "away": {
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 107.4
+        "projected": 118.4
       },
       "winner": "UNDECIDED"
     },
@@ -73,7 +73,7 @@
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 115.7
+        "projected": 115.3
       },
       "winner": "UNDECIDED"
     },
@@ -82,13 +82,13 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 112.8
+        "projected": 114
       },
       "away": {
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 109.2
+        "projected": 111.5
       },
       "winner": "UNDECIDED"
     }
