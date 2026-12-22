@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T07:11:45.877Z",
+  "lastUpdated": "2026-12-22T15:10:33.295Z",
   "leagueId": "1166030619",
   "seasons": [
     {
@@ -798,6 +798,46 @@
           "awayTeamId": 8,
           "awayScore": 144,
           "winner": "AWAY"
+        },
+        {
+          "week": 15,
+          "homeTeamId": 10,
+          "homeScore": 139.8,
+          "awayTeamId": 9,
+          "awayScore": 118.9,
+          "winner": "HOME"
+        },
+        {
+          "week": 15,
+          "homeTeamId": 2,
+          "homeScore": 137.3,
+          "awayTeamId": 8,
+          "awayScore": 84.6,
+          "winner": "HOME"
+        },
+        {
+          "week": 15,
+          "homeTeamId": 4,
+          "homeScore": 81.3,
+          "awayTeamId": 7,
+          "awayScore": 105,
+          "winner": "AWAY"
+        },
+        {
+          "week": 15,
+          "homeTeamId": 6,
+          "homeScore": 84.9,
+          "awayTeamId": 5,
+          "awayScore": 142.5,
+          "winner": "AWAY"
+        },
+        {
+          "week": 15,
+          "homeTeamId": 11,
+          "homeScore": 131.1,
+          "awayTeamId": 12,
+          "awayScore": 112.4,
+          "winner": "HOME"
         }
       ],
       "champion": {
