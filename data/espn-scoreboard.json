@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T06:47:05.101Z",
+  "lastUpdated": "2026-12-23T14:32:13.631Z",
   "week": 16,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 133.8
+        "projected": 137
       },
       "away": {
         "teamId": 10,
@@ -28,7 +28,7 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 122.7
+        "projected": 123.2
       },
       "winner": "UNDECIDED"
     },
@@ -43,7 +43,7 @@
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 97.4
+        "projected": 96.2
       },
       "winner": "UNDECIDED"
     },
@@ -52,13 +52,13 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 100.9
+        "projected": 101.3
       },
       "away": {
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 118.4
+        "projected": 118.6
       },
       "winner": "UNDECIDED"
     },
@@ -73,7 +73,7 @@
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 115.3
+        "projected": 116.5
       },
       "winner": "UNDECIDED"
     },
@@ -88,7 +88,7 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 111.5
+        "projected": 112
       },
       "winner": "UNDECIDED"
     }
