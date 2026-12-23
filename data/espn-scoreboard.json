@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T14:32:13.631Z",
+  "lastUpdated": "2026-12-23T20:20:07.148Z",
   "week": 16,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 137
+        "projected": 136.9
       },
       "away": {
         "teamId": 10,
@@ -28,7 +28,7 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 123.2
+        "projected": 123.1
       },
       "winner": "UNDECIDED"
     },
@@ -67,13 +67,13 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 114
+        "projected": 113.9
       },
       "away": {
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 116.5
+        "projected": 116.2
       },
       "winner": "UNDECIDED"
     },
@@ -82,7 +82,7 @@
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 123.3
+        "projected": 126.8
       },
       "away": {
         "teamId": 12,
