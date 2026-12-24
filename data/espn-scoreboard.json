@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T14:33:34.857Z",
+  "lastUpdated": "2026-12-24T20:23:35.852Z",
   "week": 16,
   "matchups": [
     {
@@ -52,7 +52,7 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 85.6
+        "projected": 101.3
       },
       "away": {
         "teamId": 5,
@@ -88,7 +88,7 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 111.7
+        "projected": 113.7
       },
       "winner": "UNDECIDED"
     }
