@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T20:20:07.148Z",
+  "lastUpdated": "2026-12-24T00:34:46.300Z",
   "week": 16,
   "matchups": [
     {
@@ -13,7 +13,7 @@
         "teamId": 10,
         "name": "Perry Hall  Pickers ",
         "score": 0,
-        "projected": 124.2
+        "projected": 124.6
       },
       "winner": "UNDECIDED"
     },
@@ -43,7 +43,7 @@
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 96.2
+        "projected": 112.5
       },
       "winner": "UNDECIDED"
     },
@@ -52,7 +52,7 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 101.3
+        "projected": 85.6
       },
       "away": {
         "teamId": 5,
@@ -73,7 +73,7 @@
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 116.2
+        "projected": 115.4
       },
       "winner": "UNDECIDED"
     },
@@ -88,7 +88,7 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 112
+        "projected": 111.7
       },
       "winner": "UNDECIDED"
     }
