@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T16:43:46.718Z",
+  "lastUpdated": "2026-12-26T20:34:51.597Z",
   "week": 16,
   "matchups": [
     {
@@ -28,7 +28,7 @@
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 122.9
+        "projected": 122.5
       },
       "winner": "UNDECIDED"
     },
@@ -52,13 +52,13 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 111
+        "projected": 117.1
       },
       "away": {
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 119.2
+        "projected": 119.1
       },
       "winner": "UNDECIDED"
     },
@@ -67,7 +67,7 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 115.6
+        "projected": 108.2
       },
       "away": {
         "teamId": 11,
@@ -88,7 +88,7 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 113.8
+        "projected": 113.4
       },
       "winner": "UNDECIDED"
     }
