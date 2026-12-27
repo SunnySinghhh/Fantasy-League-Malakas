@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T13:45:38.473Z",
+  "lastUpdated": "2026-12-27T18:39:32.606Z",
   "week": 16,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 136.8
+        "projected": 136.5
       },
       "away": {
         "teamId": 10,
@@ -22,7 +22,7 @@
         "teamId": 1,
         "name": "Sunny's Sp*rm Bank",
         "score": 0,
-        "projected": 121.7
+        "projected": 123
       },
       "away": {
         "teamId": 2,
@@ -58,7 +58,7 @@
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 119.3
+        "projected": 118.7
       },
       "winner": "UNDECIDED"
     },
@@ -67,13 +67,13 @@
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 108.2
+        "projected": 117.7
       },
       "away": {
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 115.5
+        "projected": 113.4
       },
       "winner": "UNDECIDED"
     },
