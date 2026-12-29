@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T11:52:18.662Z",
+  "lastUpdated": "2026-12-29T19:26:35.681Z",
   "week": 17,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 1,
         "name": "Sunny's Sp*rm Bank",
         "score": 0,
-        "projected": 125.2
+        "projected": 127.6
       },
       "away": {
         "teamId": 10,
@@ -22,13 +22,13 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 130.1
+        "projected": 129.7
       },
       "away": {
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 128
+        "projected": 127.4
       },
       "winner": "UNDECIDED"
     },
@@ -37,13 +37,13 @@
         "teamId": 9,
         "name": "Milkballs Revengers ",
         "score": 0,
-        "projected": 120.8
+        "projected": 119.9
       },
       "away": {
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 94.4
+        "projected": 95.7
       },
       "winner": "UNDECIDED"
     },
@@ -52,13 +52,13 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 100.3
+        "projected": 99.8
       },
       "away": {
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 108.9
+        "projected": 109
       },
       "winner": "UNDECIDED"
     },
@@ -67,13 +67,13 @@
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 115.5
+        "projected": 115.2
       },
       "away": {
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 119
+        "projected": 116.7
       },
       "winner": "UNDECIDED"
     },
@@ -82,13 +82,13 @@
         "teamId": 11,
         "name": "🍆💦 Mayebe Lil but u can CDs🥜",
         "score": 0,
-        "projected": 93.7
+        "projected": 93.6
       },
       "away": {
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 108.1
+        "projected": 116.4
       },
       "winner": "UNDECIDED"
     }
