@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T07:30:15.648Z",
+  "lastUpdated": "2026-12-30T15:45:04.604Z",
   "week": 17,
   "matchups": [
     {
@@ -7,7 +7,7 @@
         "teamId": 1,
         "name": "Sunny's Sp*rm Bank",
         "score": 0,
-        "projected": 127.7
+        "projected": 128.8
       },
       "away": {
         "teamId": 10,
@@ -88,7 +88,7 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 116.5
+        "projected": 119.7
       },
       "winner": "UNDECIDED"
     }
