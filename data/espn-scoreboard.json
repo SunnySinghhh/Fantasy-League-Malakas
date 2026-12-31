@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T09:40:41.246Z",
+  "lastUpdated": "2026-12-31T17:38:09.383Z",
   "week": 17,
   "matchups": [
     {
@@ -22,13 +22,13 @@
         "teamId": 3,
         "name": "The Navengers",
         "score": 0,
-        "projected": 130.8
+        "projected": 130.9
       },
       "away": {
         "teamId": 2,
         "name": "JPOPS",
         "score": 0,
-        "projected": 127.4
+        "projected": 127.5
       },
       "winner": "UNDECIDED"
     },
@@ -73,7 +73,7 @@
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 116.8
+        "projected": 116.6
       },
       "winner": "UNDECIDED"
     },
@@ -88,7 +88,7 @@
         "teamId": 12,
         "name": "DeeGotti's Welfare Warriors ",
         "score": 0,
-        "projected": 119.7
+        "projected": 112.9
       },
       "winner": "UNDECIDED"
     }
