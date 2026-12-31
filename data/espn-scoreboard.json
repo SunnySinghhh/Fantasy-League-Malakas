@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T17:38:09.383Z",
+  "lastUpdated": "2026-12-31T22:58:44.074Z",
   "week": 17,
   "matchups": [
     {
@@ -43,7 +43,7 @@
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 95.7
+        "projected": 89.5
       },
       "winner": "UNDECIDED"
     },
@@ -67,7 +67,7 @@
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 115.2
+        "projected": 121.7
       },
       "away": {
         "teamId": 5,
