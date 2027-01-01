@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T03:33:45.247Z",
+  "lastUpdated": "2027-01-01T11:59:56.834Z",
   "week": 17,
   "matchups": [
     {
@@ -52,7 +52,7 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 111
+        "projected": 85.5
       },
       "away": {
         "teamId": 6,
@@ -73,7 +73,7 @@
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 117.6
+        "projected": 118
       },
       "winner": "UNDECIDED"
     },
