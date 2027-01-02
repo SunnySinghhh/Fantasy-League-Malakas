@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T19:38:12.902Z",
+  "lastUpdated": "2027-01-02T01:00:12.266Z",
   "week": 17,
   "matchups": [
     {
@@ -7,13 +7,13 @@
         "teamId": 1,
         "name": "Sunny's Sp*rm Bank",
         "score": 0,
-        "projected": 129
+        "projected": 129.9
       },
       "away": {
         "teamId": 10,
         "name": "Perry Hall  Pickers ",
         "score": 0,
-        "projected": 125.6
+        "projected": 111.9
       },
       "winner": "UNDECIDED"
     },
@@ -37,13 +37,13 @@
         "teamId": 9,
         "name": "Milkballs Revengers ",
         "score": 0,
-        "projected": 118.9
+        "projected": 120.4
       },
       "away": {
         "teamId": 8,
         "name": "Pandelidis FC",
         "score": 0,
-        "projected": 95.9
+        "projected": 95.5
       },
       "winner": "UNDECIDED"
     },
@@ -52,13 +52,13 @@
         "teamId": 7,
         "name": "Xios United",
         "score": 0,
-        "projected": 86.7
+        "projected": 86.8
       },
       "away": {
         "teamId": 6,
         "name": "Houston Hicks",
         "score": 0,
-        "projected": 109
+        "projected": 108.9
       },
       "winner": "UNDECIDED"
     },
@@ -67,13 +67,13 @@
         "teamId": 4,
         "name": "Byzantine Boomers",
         "score": 0,
-        "projected": 125.4
+        "projected": 125.7
       },
       "away": {
         "teamId": 5,
         "name": "Ecuador roof repair",
         "score": 0,
-        "projected": 118.3
+        "projected": 119.3
       },
       "winner": "UNDECIDED"
     },
